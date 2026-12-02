@@ -25,3 +25,10 @@ Based on the performance metrics up to Q3 for McDonald's, Wendy's and Burger Kin
 McDonald's (MCD) has faced successive double-digit losses in both Q2 and Q3, causing it to fall significantly from its starting price. MCD definitely needs a very strong Q4 to recover and minimize its yearly losses.
 Wendy's (WEN) experienced high volatility, with a massive drop in Q3 after a strong recovery in Q2. It also needs a strong Q4 to push back into positive territory for the year.
 Restaurant Brands International (QSR) has remained relatively stable, with positive returns in Q1 and Q3, and only a minor drop in Q2. QSR is in a much more comfortable position compared to the others, though a solid Q4 would lock in a positive year.
+
+Based on Sales/Revenue analysis
+McDonald's (MCD) remains the market leader in revenue, hovering between 6.5B and 6.5B and 7.2B. It experienced a minor seasonal decline in Q1 2026 but recovered strongly in Q2 and Q3.
+
+Restaurant Brands International (QSR) sits in the middle tier, generating stable revenue of around 2.3B to 2.3B to 2.5B per quarter, following a growth trajectory similar to McDonald's.
+
+Wendy's (WEN) operates on a smaller corporate scale, generating consistent quarterly revenue in the range of 540M to 540M to 570M.
