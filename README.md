@@ -19,3 +19,9 @@ pip install python-dateutil
 
 This project was created to help guide you through two different methods when paying debt. Some questions is solves is, which method saves you the most money and which method allows you to pay your debt faster.
 
+### 3. Food Chains Financials
+Based on the performance metrics up to Q3 for McDonald's, Wendy's and Burger King:
+
+McDonald's (MCD) has faced successive double-digit losses in both Q2 and Q3, causing it to fall significantly from its starting price. MCD definitely needs a very strong Q4 to recover and minimize its yearly losses.
+Wendy's (WEN) experienced high volatility, with a massive drop in Q3 after a strong recovery in Q2. It also needs a strong Q4 to push back into positive territory for the year.
+Restaurant Brands International (QSR) has remained relatively stable, with positive returns in Q1 and Q3, and only a minor drop in Q2. QSR is in a much more comfortable position compared to the others, though a solid Q4 would lock in a positive year.
